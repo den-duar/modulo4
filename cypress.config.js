@@ -7,7 +7,7 @@ module.exports = defineConfig({
   e2e: {
     specPattern: "**/*.feature",
     async setupNodeEvents(on, config) {
-      const version = config.env.version || 'qa'
+      const version = config.env.version || 'prd'
       config.env = require(`./cypress/config/${version}.json`);
       config.baseUrl = config.env.baseUrl;
 

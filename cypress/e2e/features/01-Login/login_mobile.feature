@@ -5,7 +5,8 @@ Funcionalidade: Experiência Mobile Web no Saucedemo
     Como um usuário acessando pelo celular
     Eu quero fazer login e navegar no Saucedemo
     Para garantir que o layout responsivo funcione corretamente
-
+    
+    @responsivo
     Esquema do Cenário: Login bem-sucedido e layout em coluna única no Iphone
         Dado que acesso o Saucedemo em um dispositivo "<device>"
         Quando realizo login mobile com o usuário "standard_user" e senha "secret_sauce"
